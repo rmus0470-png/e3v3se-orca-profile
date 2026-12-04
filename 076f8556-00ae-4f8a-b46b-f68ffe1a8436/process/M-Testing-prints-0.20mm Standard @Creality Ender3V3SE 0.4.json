@@ -3,7 +3,7 @@
 	"first_layer_flow_ratio": "1.06",
 	"from": "User",
 	"inherits": "0.20mm Standard @Creality Ender3V3SE 0.4",
-	"initial_layer_print_height": "1.2",
+	"initial_layer_print_height": "0.22",
 	"initial_layer_speed": [
 		"35"
 	],
