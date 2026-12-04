@@ -1,1 +1,15 @@
-{"bundle_id":"076f8556-00ae-4f8a-b46b-f68ffe1a8436_M-Creality Ender-3 V3 SE 0.4 nozzle_20261204093749","bundle_type":"printer config bundle","filament_config":["filament/M-Soleyin Basic PETG @Ender-3 V3 SE-all.json","filament/MSwiss-Standard-0.4-Soleyin Basic PETG @Ender-3 V3 SE-all.json","filament/Polymaker-PETG-Ender3v3se-0.4-microswiss-0.4-hyper-hardened.json","filament/Soleyin Basic PETG @Ender-3 V3 SE-M-Swis-hyper-0.4-40mms.json"],"printer_config":["printer/M-Creality Ender-3 V3 SE 0.4 nozzle.json"],"printer_preset_name":"M-Creality Ender-3 V3 SE 0.4 nozzle","process_config":["process/M-0.20mm Standard @Creality Ender3V3SE 0.4.json","process/M-Testing-prints-0.20mm Standard @Creality Ender3V3SE 0.4.json","process/Speed+M-0.20mm Standard @Creality Ender3V3SE 0.4.json"],"version":"00.00.00.00"}
+{
+  "bundle_id": "076f8556-00ae-4f8a-b46b-f68ffe1a8436_M-Creality Ender-3 V3 SE 0.4 nozzle_20261204093749",
+  "bundle_type": "printer config bundle",
+  "filament_config": [
+    "filament/Polymaker-PETG-Ender3v3se-0.4-microswiss-0.4-hyper-hardened.json"
+  ],
+  "printer_config": [
+    "printer/M-Creality Ender-3 V3 SE 0.4 nozzle.json"
+  ],
+  "printer_preset_name": "M-Creality Ender-3 V3 SE 0.4 nozzle",
+  "process_config": [
+    "process/M-Testing-prints-0.20mm Standard @Creality Ender3V3SE 0.4.json"
+  ],
+  "version": "00.00.00.00"
+}
