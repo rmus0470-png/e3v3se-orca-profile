@@ -1,0 +1,15 @@
+{
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"0.98"
+	],
+	"filament_settings_id": [
+		"m-Soleyin Basic PETG @Ender-3 V3 SE-all"
+	],
+	"from": "User",
+	"inherits": "Soleyin Basic PETG @Ender-3 V3 SE-all",
+	"name": "m-Soleyin Basic PETG @Ender-3 V3 SE-all",
+	"version": "2.3.2.89"
+}

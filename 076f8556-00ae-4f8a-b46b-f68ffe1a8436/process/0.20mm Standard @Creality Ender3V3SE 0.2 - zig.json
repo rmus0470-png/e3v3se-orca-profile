@@ -1,0 +1,14 @@
+{
+	"from": "User",
+	"inherits": "0.20mm Standard @Creality Ender3V3SE 0.2",
+	"name": "0.20mm Standard @Creality Ender3V3SE 0.2 - zig",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "0.20mm Standard @Creality Ender3V3SE 0.2 - zig",
+	"sparse_infill_pattern": "zigzag",
+	"version": "2.3.2.89"
+}
