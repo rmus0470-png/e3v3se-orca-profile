@@ -1,0 +1,15 @@
+{
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"M-Soleyin Ultra PLA @Ender-3 V3 SE-all - Copy"
+	],
+	"from": "User",
+	"inherits": "Soleyin Ultra PLA @Ender-3 V3 SE-all",
+	"name": "M-Soleyin Ultra PLA @Ender-3 V3 SE-all - Copy",
+	"nozzle_temperature": [
+		"215"
+	],
+	"version": "2.3.2.90"
+}
