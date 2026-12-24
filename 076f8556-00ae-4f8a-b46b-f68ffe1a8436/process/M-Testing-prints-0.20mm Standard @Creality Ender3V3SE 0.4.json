@@ -6,9 +6,9 @@
 	"initial_layer_speed": [
 		"35"
 	],
-	"inner_wall_flow_ratio": "0.98",
+	"inner_wall_flow_ratio": "0.93",
 	"name": "M-Testing-prints-0.20mm Standard @Creality Ender3V3SE 0.4",
-	"outer_wall_flow_ratio": "0.98",
+	"outer_wall_flow_ratio": "0.93",
 	"precise_outer_wall": "0",
 	"print_extruder_id": [
 		"1"
