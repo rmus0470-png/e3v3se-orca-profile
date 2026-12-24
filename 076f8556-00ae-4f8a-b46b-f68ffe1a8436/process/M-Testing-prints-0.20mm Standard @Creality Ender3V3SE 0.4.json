@@ -1,6 +1,6 @@
 {
 	"detect_thin_wall": "0",
-	"first_layer_flow_ratio": "0.8",
+	"first_layer_flow_ratio": "0.9",
 	"from": "User",
 	"inherits": "0.20mm Standard @Creality Ender3V3SE 0.4",
 	"initial_layer_speed": [
@@ -8,7 +8,7 @@
 	],
 	"inner_wall_flow_ratio": "0.8",
 	"name": "M-Testing-prints-0.20mm Standard @Creality Ender3V3SE 0.4",
-	"outer_wall_flow_ratio": "0.8",
+	"outer_wall_flow_ratio": "0.9",
 	"precise_outer_wall": "0",
 	"print_extruder_id": [
 		"1"
