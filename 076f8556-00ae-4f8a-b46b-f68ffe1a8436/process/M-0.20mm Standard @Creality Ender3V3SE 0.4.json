@@ -1,7 +1,6 @@
 {
 	"bottom_shell_layers": "5",
 	"detect_thin_wall": "0",
-	"first_layer_flow_ratio": "1.05",
 	"from": "User",
 	"inherits": "0.20mm Standard @Creality Ender3V3SE 0.4",
 	"initial_layer_speed": [
