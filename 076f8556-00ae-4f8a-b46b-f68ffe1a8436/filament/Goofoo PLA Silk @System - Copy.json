@@ -1,0 +1,28 @@
+{
+	"compatible_printers": [
+		"Creality Ender-3 V3 SE 0.4 nozzle"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.89",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_settings_id": [
+		"Goofoo PLA Silk @System - Copy"
+	],
+	"from": "User",
+	"inherits": "Goofoo PLA Silk @System",
+	"name": "Goofoo PLA Silk @System - Copy",
+	"version": "2.4.0.36"
+}
