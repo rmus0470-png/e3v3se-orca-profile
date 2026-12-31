@@ -10,14 +10,6 @@
 		"Bowden High Flow",
 		"Bowden Extra High Flow"
 	],
-	"filament_flow_ratio": [
-		"0.89",
-		"nil",
-		"nil",
-		"nil",
-		"nil",
-		"nil"
-	],
 	"filament_settings_id": [
 		"Goofoo PLA Silk @System - Copy"
 	],
