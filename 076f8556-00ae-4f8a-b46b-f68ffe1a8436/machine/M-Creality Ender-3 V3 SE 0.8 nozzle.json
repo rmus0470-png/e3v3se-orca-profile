@@ -1,11 +1,13 @@
 {
 	"from": "User",
 	"gcode_flavor": "klipper",
+	"host_type": "moonraker",
 	"inherits": "Creality Ender-3 V3 SE 0.8 nozzle",
 	"name": "M-Creality Ender-3 V3 SE 0.8 nozzle",
 	"nozzle_type": [
 		"hardened_steel"
 	],
+	"print_host": "10.0.0.224",
 	"printer_agent": "moonraker",
 	"printer_extruder_id": [
 		"1"
