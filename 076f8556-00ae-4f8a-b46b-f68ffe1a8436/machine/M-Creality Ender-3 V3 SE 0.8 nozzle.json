@@ -1,0 +1,18 @@
+{
+	"from": "User",
+	"gcode_flavor": "klipper",
+	"inherits": "Creality Ender-3 V3 SE 0.8 nozzle",
+	"name": "M-Creality Ender-3 V3 SE 0.8 nozzle",
+	"nozzle_type": [
+		"hardened_steel"
+	],
+	"printer_agent": "moonraker",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "M-Creality Ender-3 V3 SE 0.8 nozzle",
+	"version": "2.3.2.93"
+}
