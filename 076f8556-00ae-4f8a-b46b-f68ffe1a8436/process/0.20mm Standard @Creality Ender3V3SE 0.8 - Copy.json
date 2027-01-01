@@ -1,6 +1,7 @@
 {
 	"first_layer_flow_ratio": "1.02",
 	"from": "User",
+	"gap_fill_target": "topbottom",
 	"inherits": "0.20mm Standard @Creality Ender3V3SE 0.8",
 	"name": "0.20mm Standard @Creality Ender3V3SE 0.8 - Copy",
 	"print_extruder_id": [
