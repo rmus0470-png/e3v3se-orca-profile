@@ -11,5 +11,6 @@
 	],
 	"print_settings_id": "0.20mm Standard @Creality Ender3V3SE 0.8 - Copy",
 	"set_other_flow_ratios": "1",
-	"version": "2.3.2.93"
+	"version": "2.3.2.93",
+	"wall_loops": "3"
 }
