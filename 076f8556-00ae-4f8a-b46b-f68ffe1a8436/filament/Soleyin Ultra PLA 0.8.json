@@ -20,10 +20,10 @@
 	],
 	"inherits": "Generic PLA @Creality Ender-3V3-all",
 	"name": "Soleyin Ultra PLA 0.8",
-	"nozzle_temperature_initial_layer": [
-		"225"
+	"nozzle_temperature": [
+		"200"
 	],
-	"nozzle_temperature_range_low": [
+	"nozzle_temperature_initial_layer": [
 		"210"
 	],
 	"version": "2.3.2.93"
