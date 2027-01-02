@@ -1,5 +1,5 @@
 {
-	"first_layer_flow_ratio": "0.93",
+	"first_layer_flow_ratio": "0.89",
 	"from": "User",
 	"gap_fill_target": "topbottom",
 	"inherits": "0.20mm Standard @Creality Ender3V3SE 0.8",
@@ -12,7 +12,9 @@
 	],
 	"print_settings_id": "0.20mm Standard @Creality Ender3V3SE 0.8 - Copy",
 	"set_other_flow_ratios": "1",
+	"sparse_infill_pattern": "rectilinear",
 	"top_shell_layers": "5",
 	"version": "2.3.2.93",
-	"wall_loops": "3"
+	"wall_loops": "3",
+	"wall_sequence": "inner-outer-inner wall"
 }
