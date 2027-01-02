@@ -1,5 +1,5 @@
 {
-	"first_layer_flow_ratio": "1.02",
+	"first_layer_flow_ratio": "0.96",
 	"from": "User",
 	"gap_fill_target": "topbottom",
 	"inherits": "0.20mm Standard @Creality Ender3V3SE 0.8",
